@@ -67,3 +67,45 @@ img {
     width: calc(100% - 40px);
   }
 }
+
+/* Navbar Navigation Links */
+.navbar-link {
+  color: #989898;
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: #ff3d0a;
+}
+
+/* Navbar Slash Separators */
+.navbar-separator {
+  color: #989898;
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 14px;
+}
+
+.download-cv {
+  color: #989898;
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  text-decoration: underline;
+  text-decoration-color: #989898;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease;
+}
+
+.download-cv:hover {
+  color: #ff3d0a;
+  text-decoration-color: #ff3d0a;
+}
