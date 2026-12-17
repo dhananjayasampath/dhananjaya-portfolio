@@ -20,7 +20,7 @@ export default function Navbar() {
       initial={{ y: -40, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
-      className="fixed left-0 top-0 z-50 w-full bg-transparent"
+      className="absolute left-0 top-0 z-50 w-full bg-transparent"
     >
       <nav className="container-main relative flex h-20 items-center justify-between">
 
@@ -46,8 +46,6 @@ export default function Navbar() {
               <a href={link.href} className="navbar-link">
                 {link.label}
               </a>
-
-              
             </div>
           ))}
         </div>
