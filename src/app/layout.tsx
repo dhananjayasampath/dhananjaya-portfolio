@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 
 import {
@@ -8,6 +9,7 @@ import {
 } from "next/font/google";
 
 import "./globals.css";
+import Preloader from "@/components/layout/Preloader";
 
 // Roboto - Navigation font
 const roboto = Roboto({
@@ -42,48 +44,8 @@ const spaceMono = Space_Mono({
 // SEO Metadata
 export const metadata: Metadata = {
   title: "Dhananjaya Sampath | AI/ML Engineer",
-
   description:
-    "Personal portfolio of Dhananjaya Sampath, an aspiring AI/ML Engineer interested in Machine Learning, Deep Learning and Computer Vision. Explore my projects, education and journey in technology.",
-
-  applicationName: "Dhananjaya Sampath Portfolio",
-
-  authors: [
-    {
-      name: "Dhananjaya Sampath",
-    },
-  ],
-
-  creator: "Dhananjaya Sampath",
-
-  publisher: "Dhananjaya Sampath",
-
-  robots: {
-    index: true,
-    follow: true,
-  },
-
-  openGraph: {
-    title: "Dhananjaya Sampath | AI/ML Engineer",
-
-    description:
-      "Explore my portfolio, projects and journey in Artificial Intelligence, Machine Learning and Computer Vision.",
-
-    siteName: "Dhananjaya Sampath Portfolio",
-
-    type: "website",
-
-    locale: "en_US",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Dhananjaya Sampath | AI/ML Engineer",
-
-    description:
-      "Explore my portfolio, projects and journey in Artificial Intelligence, Machine Learning and Computer Vision.",
-  },
+    "Personal portfolio of Dhananjaya Sampath, an aspiring AI/ML Engineer interested in machine learning, deep learning and computer vision.",
 };
 
 export default function RootLayout({
@@ -96,6 +58,7 @@ export default function RootLayout({
       <body
         className={`${roboto.variable} ${spaceGrotesk.variable} ${inter.variable} ${spaceMono.variable}`}
       >
+        <Preloader />
         {children}
       </body>
     </html>
