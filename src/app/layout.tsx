@@ -1,5 +1,5 @@
-
 import type { Metadata } from "next";
+
 import {
   Space_Grotesk,
   Inter,
@@ -39,10 +39,51 @@ const spaceMono = Space_Mono({
   display: "swap",
 });
 
+// SEO Metadata
 export const metadata: Metadata = {
   title: "Dhananjaya Sampath | AI/ML Engineer",
+
   description:
-    "Personal portfolio of Dhananjaya Sampath, an aspiring AI/ML Engineer interested in machine learning, deep learning and computer vision.",
+    "Personal portfolio of Dhananjaya Sampath, an aspiring AI/ML Engineer interested in Machine Learning, Deep Learning and Computer Vision. Explore my projects, education and journey in technology.",
+
+  applicationName: "Dhananjaya Sampath Portfolio",
+
+  authors: [
+    {
+      name: "Dhananjaya Sampath",
+    },
+  ],
+
+  creator: "Dhananjaya Sampath",
+
+  publisher: "Dhananjaya Sampath",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "Dhananjaya Sampath | AI/ML Engineer",
+
+    description:
+      "Explore my portfolio, projects and journey in Artificial Intelligence, Machine Learning and Computer Vision.",
+
+    siteName: "Dhananjaya Sampath Portfolio",
+
+    type: "website",
+
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title: "Dhananjaya Sampath | AI/ML Engineer",
+
+    description:
+      "Explore my portfolio, projects and journey in Artificial Intelligence, Machine Learning and Computer Vision.",
+  },
 };
 
 export default function RootLayout({

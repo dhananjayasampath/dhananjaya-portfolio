@@ -19,7 +19,7 @@ export default function About() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="absolute -left-50 top-110 w-130 -translate-y-1/2 -rotate-90 text-left font-heading text-[120px] font-bold uppercase leading-none tracking-[-0.06em] text-[#171717]"
+          className="absolute -left-49 top-105 w-130 -translate-y-1/2 -rotate-90 text-left font-heading text-[120px] font-bold uppercase leading-none tracking-[-0.06em] text-[#171717]"
         >
           BEHIND&nbsp;THE CODE
         </motion.h2>
@@ -37,7 +37,7 @@ export default function About() {
           Undergraduate at
           <br />
           Rajarata University of Sri Lanka
-          <div className="mt-2 h-px w-full bg-white/40" />
+          <div className="mt-2 h-px w-full bg-white/20" />
         </motion.p>
 
         
@@ -83,9 +83,9 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="absolute bottom-[14%] right-[12%] w-[38%] max-w-130"
+          className="absolute bottom-[14%] right-[12%] w-[38%] max-w-120"
         >
-          <p className="font-roboto text-[12px] font-normal leading-4 text-[#A0A0A0]">
+          <p className="font-roboto text-[13px] font-normal leading-4.5 text-[#A0A0A0]">
             I&apos;m a developer focused on building intelligent and
             efficient solutions using data and modern technologies.
             I enjoy working on solutions that analyze patterns,
@@ -95,7 +95,7 @@ export default function About() {
             and useful in real-world scenarios.
           </p>
 
-          <p className="mt-4 font-roboto text-[12px] font-normal leading-4 text-[#A0A0A0]">
+          <p className="mt-4 font-roboto text-[13px] font-normal leading-4.5 text-[#A0A0A0]">
             My journey in AI and machine learning is driven by
             curiosity and continuous learning. I&apos;m actively exploring
             areas like computer vision, data analysis, and modern
@@ -158,6 +158,7 @@ export default function About() {
           </p>
         </div>
       </div>
+      <div className="absolute bottom-13.75 left-[14%] right-[0%] h-0.5 bg-white/10" />
     </section>
   );
 }

@@ -25,7 +25,7 @@ export default function Knowledge() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 1, ease: "easeOut" }}
-      className="relative min-h-[760px] overflow-hidden bg-[#050505] px-6 pb-14 pt-[230px] md:px-[4%] md:pt-[340px]"
+      className="relative min-h-190 overflow-hidden bg-[#050505] px-6 pb-14 pt-57.5 md:px-[4%] md:pt-85"
     >
       {/* Background Heading */}
       <h2 className="pointer-events-none absolute right-[2%] top-12 z-0 text-right font-heading text-[clamp(3.2rem,8.5vw,8rem)] font-extrabold uppercase leading-[0.82] tracking-[-0.065em] text-[#151515]">
@@ -35,7 +35,7 @@ export default function Knowledge() {
       </h2>
 
       {/* Education Content */}
-      <div className="relative z-10 mx-auto grid max-w-[1440px] grid-cols-1 md:grid-cols-2">
+      <div className="relative z-10 mx-auto grid max-w-360 grid-cols-1 md:grid-cols-2">
 
         {/* First Column */}
         <div className="pb-12 text-right md:pr-6">
